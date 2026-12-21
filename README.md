@@ -55,7 +55,7 @@ Fetches `/api/models` and `/api/images/models` from NOPEEP and OpenRouter's publ
 - Chat models: the input and output rates (USD per 1M tokens) equal OpenRouter's list price. Confidential routes are pinned to one provider, so they are compared with that provider's own line on the ZDR list.
 - Every model is on OpenRouter's public Zero Data Retention list.
 - Image models: the image output, input and output rates equal the highest rate among OpenRouter's ZDR endpoints for that model (NOPEEP quotes the highest one).
-- NOPEEP refreshes its copy of OpenRouter's list every 10 minutes. If OpenRouter changes a price, the two can differ for up to 10 minutes; run the check again. Billing always uses the `usage.cost` OpenRouter returns for each answer, not the listed rate.
+- NOPEEP refreshes its copy of OpenRouter's list every 2 minutes. If OpenRouter changes a price, the two can differ for up to 2 minutes; run the check again. Billing always uses the `usage.cost` OpenRouter returns for each answer, not the listed rate.
 - Per-request or per-image-input fees: OpenRouter lists these for some models. NOPEEP's list does not publish them, so they are reported as `[skip]`. They are part of OpenRouter's `usage.cost`, which is what NOPEEP bills.
 
 Real output, 21 Dec 2026:
