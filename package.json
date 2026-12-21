@@ -1,0 +1,19 @@
+{
+  "name": "nopeep-verify",
+  "version": "0.1.0",
+  "description": "Independent checks for the NOPEEP AI gateway: prices, Hood Credit roots, fee split, creator tax, burns, receipts and served front-end files.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "nopeep-verify": "verify.mjs"
+  },
+  "scripts": {
+    "verify": "node verify.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ethers": "^6.13.4"
+  }
+}
